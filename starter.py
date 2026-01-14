@@ -71,3 +71,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Repository note: commit for Week 0 starter template.
