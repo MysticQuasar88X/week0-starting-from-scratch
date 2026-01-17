@@ -9,14 +9,14 @@ This script demonstrates:
 Run:
     python starter.py
 
-Example interaction:
-    What's your name? Alice
-    Hello, Alice!
+    Example interaction:
+        What's your name? Alice
+            Hello, Alice!
 
-    Let's try adding two numbers.
-    Enter a number: 2
-    Enter another number: 3
-    2.0 + 3.0 = 5.0
+                Let's try adding two numbers.
+                    Enter a number: 2
+                        Enter another number: 3
+                            2.0 + 3.0 = 5.0
 """
 
 from typing import Any
